@@ -1,0 +1,17 @@
+{"query": "transformer architecture in NLP", "relevant_ids": ["arxiv:2105.00813v2", "arxiv:2104.10640v3", "arxiv:2402.05964v2"], "notes": "Verified on arxiv-only pool (SS 429); survey / NLP transformer papers"}
+{"query": "attention is all you need", "relevant_ids": ["arxiv:1706.03762v7"], "notes": "Vaswani et al.; if MRR=0, run main.py --json and replace paper_id with exact version from output"}
+{"query": "BERT pretraining contextual language models", "relevant_ids": ["arxiv:1810.04805v2"], "notes": "Devlin et al. BERT"}
+{"query": "RoBERTa robustly optimized BERT pretraining", "relevant_ids": ["arxiv:1907.11692v3"], "notes": "Liu et al. RoBERTa"}
+{"query": "language models are few-shot learners", "relevant_ids": ["arxiv:2005.14165v4"], "notes": "Brown et al. GPT-3"}
+{"query": "exploring the limits of transfer learning T5", "relevant_ids": ["arxiv:1910.10683v2"], "notes": "Raffel et al. T5"}
+{"query": "large language models changed NLP field", "relevant_ids": ["arxiv:2310.20633v1"], "notes": "Defining a New NLP playground; id seen in transformer/NLP ranked pool"}
+{"query": "transformer self-attention NLP survey", "relevant_ids": ["arxiv:2105.00813v2", "arxiv:2302.14017v1"], "notes": "End-of-history NLP + transformer inference survey; 2302.14017 seen in prior pool"}
+
+{"query": "efficient attention methods for long-context transformers", "relevant_ids": ["arxiv:2311.07102v2", "arxiv:2404.07143v2", "arxiv:2502.18394v7", "arxiv:2503.08879v1", "arxiv:2510.17896v1"], "notes": "semantic: long-context + efficient attention (arXiv-only labels)"}
+{"query": "survey of transformer compression pruning quantization distillation", "relevant_ids": ["arxiv:2402.05964v2", "arxiv:2308.07209v1", "arxiv:2604.04988v1", "arxiv:2208.11580v2", "arxiv:2307.00331v2"], "notes": "semantic: transformer compression families (arXiv-only labels)"}
+{"query": "instruction tuning techniques for large language models", "relevant_ids": ["arxiv:2308.10792v10", "arxiv:2303.10475v8", "arxiv:2402.11532v3", "arxiv:2312.10793v3", "arxiv:2304.03277v1"], "notes": "semantic: instruction tuning / SFT (arXiv-only labels)"}
+{"query": "preference optimization methods for aligning language models", "relevant_ids": ["arxiv:2412.14516v1", "arxiv:2405.17956v4", "arxiv:2410.06293v1", "arxiv:2407.07880v2", "arxiv:2405.00675v5"], "notes": "semantic: DPO / preference optimization / alignment (arXiv-only labels)"}
+{"query": "retrieval augmented generation for question answering systems", "relevant_ids": ["arxiv:2411.09213v1", "arxiv:2404.14760v2", "arxiv:2406.14891v2", "arxiv:2410.22353v3", "arxiv:2009.08553v4"], "notes": "semantic: RAG + QA (arXiv-only labels)"}
+{"query": "position encoding alternatives for transformers in long sequences", "relevant_ids": ["arxiv:2512.19323v1", "arxiv:2104.08698v2", "arxiv:2305.19466v2", "arxiv:2105.08399v2", "arxiv:2109.02377v2"], "notes": "semantic: positional encoding alternatives (arXiv-only labels)"}
+{"query": "robustness of transformer NLP models to noisy or misspelled text", "relevant_ids": ["arxiv:2110.03353v1", "arxiv:2305.14453v2", "arxiv:2112.08313v2", "arxiv:2501.16836v2", "arxiv:2310.14110v1"], "notes": "semantic: robustness to noise / misspellings (arXiv-only labels)"}
+{"query": "methods to reduce transformer inference latency and memory", "relevant_ids": ["arxiv:2207.00032v1", "arxiv:2302.14017v1", "arxiv:2409.04249v2", "arxiv:2505.02533v1", "arxiv:2411.13050v1"], "notes": "semantic: inference optimization latency/memory (arXiv-only labels)"}
