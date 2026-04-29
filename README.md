@@ -1,6 +1,6 @@
 # AI Research Assistant (CS 450)
 
-Natural-language research assistant: **arXiv-first** retrieval (optional Semantic Scholar on the first agent step), **deduplication**, **embedding rerank** (sentence-transformers), and **extractive** summaries (first sentence of abstract). Includes an **eval** harness that compares embedding rank vs a **token-overlap baseline** on the same candidate pool.
+Agentic research paper searcher: **arXiv-first** retrieval (optional Semantic Scholar on the first agent step), **deduplication**, **embedding rerank** (sentence-transformers), and **extractive** summaries (first sentence of abstract). Includes an **eval** harness that compares embedding rank vs a **token-overlap baseline** on the same candidate pool.
 
 For module-by-module detail and the full call chain, see [HANDOFF.md](HANDOFF.md).
 
